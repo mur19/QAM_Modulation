@@ -1,0 +1,6 @@
+qam_simulation
+*.png
+
+*.csv
+
+.vscode/
